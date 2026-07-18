@@ -1,0 +1,1 @@
+draw_text(20, 240, $"Ammo: {ammo}/{mags} Mags");
